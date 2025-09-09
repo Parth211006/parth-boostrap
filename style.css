@@ -1,0 +1,43 @@
+body {
+      background: #fff8f1;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .menu-header {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+
+    .category-buttons .btn {
+      margin: 5px;
+    }
+
+    .card img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .footer {
+      background: #fff1dc;
+      padding: 40px 0;
+      margin-top: 40px;
+    }
+
+    .footer a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+    }
+
+    .btn-warning {
+      background-color: #f8b400;
+      border: none;
+    }
